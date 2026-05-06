@@ -269,7 +269,7 @@ def game(highscore):
             pygame.draw.rect(game_window, white, pygame.Rect(coordinate[0] + padding, coordinate[1] + padding, blockwidth - 2 * padding, blockheight - 2 * padding))
             amount = find_adjecent(coordinate, mine_list)
             if amount == 0:
-                game_window.blit(zeroimg, (coordinate[0] + 10, coordinate[1] + 10))
+                game_window.blit(zeroimg, (coordinate[0] + 8, coordinate[1] + 10))
             if amount == 1:
                 game_window.blit(oneimg, (coordinate[0] + 10, coordinate[1] + 10))
             if amount == 2:
@@ -277,7 +277,7 @@ def game(highscore):
             if amount == 3:
                 game_window.blit(threeimg, (coordinate[0] + 10, coordinate[1] + 10))
             if amount == 4:
-                game_window.blit(fourimg, (coordinate[0] + 10, coordinate[1] + 10))
+                game_window.blit(fourimg, (coordinate[0] + 5, coordinate[1] + 5))
             if amount == 5:
                 game_window.blit(fiveimg, (coordinate[0] + 10, coordinate[1] + 10))
             if amount == 6:
@@ -434,7 +434,7 @@ def game_over(mine_list, flag_list, clicked_list, time, highscore):
         pygame.draw.rect(game_window, white, pygame.Rect(coordinate[0] + padding, coordinate[1] + padding, blockwidth - 2 * padding, blockheight - 2 * padding))
         amount = find_adjecent(coordinate, mine_list)
         if amount == 0:
-            game_window.blit(zeroimg, (coordinate[0] + 10, coordinate[1] + 10))
+            game_window.blit(zeroimg, (coordinate[0] + 8, coordinate[1] + 10))
         if amount == 1:
             game_window.blit(oneimg, (coordinate[0] + 10, coordinate[1]+ 10))
         if amount == 2:
@@ -442,7 +442,7 @@ def game_over(mine_list, flag_list, clicked_list, time, highscore):
         if amount == 3:
             game_window.blit(threeimg, (coordinate[0] + 10, coordinate[1] + 10))
         if amount == 4:
-            game_window.blit(fourimg, (coordinate[0] + 10, coordinate[1] + 10))
+            game_window.blit(fourimg, (coordinate[0] + 5, coordinate[1] + 5))
         if amount == 5:
             game_window.blit(fiveimg, (coordinate[0] + 10, coordinate[1] + 10))
         if amount == 6:
